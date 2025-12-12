@@ -1,0 +1,62 @@
+.siteHeader {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.headerInner {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand {
+  font-weight: 900;
+  letter-spacing: 0.2px;
+}
+
+.navLinks {
+  display: none;
+  gap: 14px;
+  align-items: center;
+}
+
+.navLink {
+  color: var(--muted);
+  font-weight: 800;
+  padding: 8px 10px;
+  border-radius: 10px;
+}
+
+.navLink.active {
+  color: var(--text);
+  background: #f3f4f6;
+}
+
+.cartLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+}
+
+.cartIcon {
+  font-size: 20px;
+}
+
+.headerBadge {
+  position: absolute;
+  top: -8px;
+  inset-inline-start: -10px;
+}
+
+@media (min-width: 720px) {
+  .navLinks {
+    display: flex;
+  }
+}

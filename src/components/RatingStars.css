@@ -1,0 +1,33 @@
+.rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-weight: 800;
+}
+
+.stars {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.star {
+  font-size: 14px;
+  color: #d1d5db;
+}
+
+.star.filled {
+  color: #f59e0b;
+}
+
+.star.half {
+  color: #fbbf24;
+}
+
+.ratingValue {
+  color: var(--text);
+}
+
+.ratingCount {
+  font-weight: 700;
+}
