@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom utility classes for Israeli ecommerce */
+@layer utilities {
+  /* Elevated card styles */
+  .card-elevated {
+    @apply bg-white rounded-xl shadow-md border border-gray-200;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  }
+  
+  .card-elevated:hover {
+    @apply shadow-lg;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  }
+  
+  /* Smooth hover transitions */
+  .hover-lift {
+    @apply transition-all duration-200 ease-in-out;
+  }
+  
+  .hover-lift:hover {
+    @apply -translate-y-0.5;
+  }
+  
+  .hover-scale {
+    @apply transition-transform duration-200 ease-in-out;
+  }
+  
+  .hover-scale:hover {
+    @apply scale-105;
+  }
+  
+  /* RTL-friendly spacing adjustments */
+  .space-x-reverse > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 1;
+  }
+  
+  /* Hebrew font optimization */
+  .font-hebrew {
+    font-family: 'Heebo', 'Alef', system-ui, sans-serif;
+  }
+  
+  /* Custom scrollbar for RTL */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    @apply bg-gray-100 rounded-lg;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 rounded-lg hover:bg-gray-400;
+  }
+}
+
+/* Base styles */
+@layer base {
+  html {
+    font-family: 'Heebo', 'Alef', system-ui, sans-serif;
+  }
+  
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+    direction: rtl;
+  }
+  
+  /* Focus styles for accessibility */
+  *:focus {
+    @apply outline-none ring-2 ring-brand-blue ring-offset-2;
+  }
+  
+  /* Smooth scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Component layer styles */
+@layer components {
+  /* Button variants */
+  .btn-primary {
+    @apply bg-brand-blue text-white hover:bg-blue-600 focus:ring-brand-blue;
+  }
+  
+  .btn-secondary {
+    @apply bg-brand-yellow text-brand-blue hover:bg-yellow-400 focus:ring-brand-yellow;
+  }
+  
+  .btn-outline {
+    @apply border-2 border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white focus:ring-brand-blue;
+  }
+  
+  /* Input styles */
+  .input-field {
+    @apply w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-blue focus:border-transparent;
+  }
+  
+  /* Card component styles */
+  .product-card {
+    @apply bg-white rounded-lg shadow-md border border-gray-200 overflow-hidden;
+  }
+  
+  .product-card:hover {
+    @apply shadow-xl transform scale-[1.02];
+    transition: all 0.2s ease-in-out;
+  }
+  
+  /* Navigation styles */
+  .nav-link {
+    @apply text-gray-700 hover:text-brand-blue transition-colors duration-200 font-medium;
+  }
+  
+  .nav-link.active {
+    @apply text-brand-blue;
+  }
+}
