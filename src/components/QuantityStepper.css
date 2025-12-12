@@ -1,0 +1,30 @@
+.qtyStepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.qtyBtn {
+  border: 0;
+  background: transparent;
+  width: 40px;
+  height: 36px;
+  cursor: pointer;
+  font-weight: 900;
+}
+
+.qtyBtn:hover {
+  background: #f3f4f6;
+}
+
+.qtyValue {
+  width: 46px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+}

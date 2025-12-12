@@ -1,0 +1,40 @@
+.home {
+  display: grid;
+  gap: 18px;
+}
+
+.homeHero {
+  padding: 18px;
+}
+
+.homeHeroInner {
+  display: grid;
+  gap: 6px;
+}
+
+.homeTitle {
+  margin: 0;
+  font-size: 24px;
+}
+
+.homeSubtitle {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.homeHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.sectionTitle {
+  margin: 0;
+}
+
+@media (min-width: 720px) {
+  .homeTitle {
+    font-size: 30px;
+  }
+}

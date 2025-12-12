@@ -1,0 +1,128 @@
+.checkoutPage {
+  display: grid;
+  gap: 14px;
+}
+
+.checkoutHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.checkoutLayout {
+  display: grid;
+  gap: 16px;
+}
+
+.checkoutForm {
+  padding: 18px;
+  display: grid;
+  gap: 14px;
+}
+
+.formGrid {
+  display: grid;
+  gap: 12px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field label {
+  font-weight: 900;
+  font-size: 14px;
+}
+
+.field input,
+.field textarea {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: #fff;
+}
+
+.field input:focus,
+.field textarea:focus {
+  outline: 2px solid rgba(14, 165, 233, 0.25);
+  border-color: rgba(14, 165, 233, 0.55);
+}
+
+.error {
+  color: var(--danger);
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.formDivider {
+  height: 1px;
+  background: var(--border);
+  margin: 2px 0;
+}
+
+.submitBtn {
+  margin-top: 6px;
+}
+
+.finePrint {
+  margin: 0;
+  font-size: 12px;
+}
+
+.orderSummary {
+  padding: 16px;
+  display: grid;
+  gap: 10px;
+  height: fit-content;
+}
+
+.lines {
+  display: grid;
+  gap: 10px;
+}
+
+.line {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px;
+  background: #fff;
+}
+
+.lineTitle {
+  font-weight: 900;
+}
+
+.summaryDivider {
+  height: 1px;
+  background: var(--border);
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.summaryRow.total {
+  font-size: 18px;
+}
+
+@media (min-width: 920px) {
+  .checkoutLayout {
+    grid-template-columns: 1fr 360px;
+    align-items: start;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .field.full {
+    grid-column: 1 / -1;
+  }
+}
