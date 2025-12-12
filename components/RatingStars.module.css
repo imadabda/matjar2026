@@ -1,0 +1,33 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.stars {
+  display: inline-flex;
+  gap: 2px;
+  line-height: 1;
+}
+
+.star {
+  font-size: 14px;
+}
+
+.full {
+  color: #f59e0b;
+}
+
+.half {
+  color: #fbbf24;
+}
+
+.empty {
+  color: rgba(90, 103, 130, 0.35);
+}
+
+.meta {
+  direction: ltr;
+}
