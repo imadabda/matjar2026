@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="220" viewBox="0 0 320 220" role="img" aria-label="Collection Care">
+  <path d="M160 70c-28 0-50 22-50 50 0 44 50 70 50 70s50-26 50-70c0-28-22-50-50-50z" fill="#0a4fe0" opacity="0.9"/>
+  <circle cx="160" cy="118" r="18" fill="#ffc400"/>
+  <text x="160" y="205" text-anchor="middle" font-family="Arial" font-size="20" fill="#0b1b3a" font-weight="800">טיפוח</text>
+</svg>

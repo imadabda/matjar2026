@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-label="Product 3">
+  <circle cx="360" cy="280" r="150" fill="#0b5fff" opacity="0.16"/>
+  <circle cx="360" cy="280" r="110" fill="#0a4fe0"/>
+  <circle cx="360" cy="280" r="26" fill="#ffc400"/>
+  <path d="M240 280 H480" stroke="#ffffff" stroke-width="10" opacity="0.5"/>
+  <text x="360" y="120" text-anchor="middle" font-family="Arial" font-size="28" fill="#0b1b3a" font-weight="800">רובוט שואב</text>
+</svg>

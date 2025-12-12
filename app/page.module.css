@@ -1,0 +1,95 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(246, 249, 255, 0.75);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(11, 95, 255, 0.12);
+}
+
+.headerInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logoMark {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, var(--primary), var(--primary-2));
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 950;
+  box-shadow: 0 14px 22px rgba(11, 95, 255, 0.22);
+}
+
+.brandName {
+  font-weight: 950;
+  letter-spacing: -0.3px;
+}
+
+.brandTagline {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.navLink {
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(11, 95, 255, 0.14);
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--text);
+  font-weight: 800;
+  font-size: 13px;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.navLink:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 18px rgba(11, 27, 58, 0.08);
+}
+
+.footer {
+  padding: 10px 0 34px;
+}
+
+.footerCard {
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(11, 95, 255, 0.12);
+  border-radius: 18px;
+  padding: 14px;
+  box-shadow: 0 12px 22px rgba(11, 27, 58, 0.06);
+}
+
+.footerTitle {
+  font-weight: 950;
+  margin-bottom: 6px;
+}
+
+.footerText {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (max-width: 520px) {
+  .brandTagline {
+    display: none;
+  }
+}

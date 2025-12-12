@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-label="Product 4">
+  <rect x="130" y="130" width="460" height="280" rx="34" fill="#0a4fe0"/>
+  <rect x="160" y="160" width="400" height="220" rx="26" fill="#0b5fff"/>
+  <rect x="310" y="420" width="100" height="18" rx="9" fill="#0b1b3a" opacity="0.5"/>
+  <circle cx="360" cy="270" r="50" fill="#ffc400" opacity="0.9"/>
+  <text x="360" y="115" text-anchor="middle" font-family="Arial" font-size="28" fill="#0b1b3a" font-weight="800">מסך 27"</text>
+</svg>

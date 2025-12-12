@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="220" viewBox="0 0 320 220" role="img" aria-label="Collection Kitchen">
+  <rect x="118" y="58" width="84" height="120" rx="26" fill="#0a4fe0"/>
+  <rect x="106" y="120" width="108" height="58" rx="22" fill="#0b5fff" opacity="0.2"/>
+  <circle cx="160" cy="108" r="20" fill="#ffc400"/>
+  <text x="160" y="205" text-anchor="middle" font-family="Arial" font-size="20" fill="#0b1b3a" font-weight="800">מטבח חכם</text>
+</svg>
