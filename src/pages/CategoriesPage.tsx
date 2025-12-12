@@ -2,7 +2,6 @@ import React, { useState, useMemo } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { products, categories } from '../data/products';
 import { ProductCard, Button } from '../components/UIComponents';
-import { Product } from '../types/catalog';
 
 const CategoriesPage: React.FC = () => {
   const [searchParams] = useSearchParams();

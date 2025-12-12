@@ -2,9 +2,16 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Button } from '../components/UIComponents';
 
+interface CartItem {
+  id: string;
+  name: string;
+  price: number;
+  quantity: number;
+}
+
 const CartPage: React.FC = () => {
   // This will be replaced with actual cart state management later
-  const cartItems: any[] = [];
+  const cartItems: CartItem[] = [];
   const total = 0;
 
   return (

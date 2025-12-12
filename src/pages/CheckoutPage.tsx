@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import { Button } from '../components/UIComponents';
 
 const CheckoutPage: React.FC = () => {
   const [formData, setFormData] = useState({
@@ -249,14 +248,13 @@ const CheckoutPage: React.FC = () => {
             </div>
           </div>
           
-          <Button 
+          <button 
             type="submit"
-            size="lg"
-            className="w-full"
+            className="w-full px-6 py-3 text-lg font-medium rounded-lg bg-brand-blue text-white hover:bg-blue-600 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-brand-blue focus:ring-offset-2 disabled:bg-gray-300 disabled:text-gray-500 disabled:cursor-not-allowed"
             disabled={isProcessing}
           >
             {isProcessing ? 'מעבד...' : 'בצע הזמנה'}
-          </Button>
+          </button>
         </div>
       </form>
     </div>
